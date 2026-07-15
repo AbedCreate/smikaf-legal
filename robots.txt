@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abedcreate.github.io/smikaf-legal/sitemap.xml
