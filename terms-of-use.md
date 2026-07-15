@@ -1,298 +1,97 @@
 # Terms of Use
 
-**Last Updated:** July 15, 2026
+**Effective and Last Updated:** July 15, 2026
 
----
+## 1. Agreement and Scope
 
-# 1. Introduction
+These Terms govern access to SMIK-Af applications, websites, dashboards, APIs, and related services. By creating an account, accepting an invitation, registering a school, or using the Platform, you agree to these Terms and the policies linked from the SMIK-Af Legal Centre. If you act for a school or organisation, you confirm that you have authority to bind it.
 
-Welcome to **SMIK-Af (School Management and Information Kit – Africa)**.
+SMIK-Af is designed solely for use in Africa. Mandatory law in the user's and school's country remains applicable and prevails over an inconsistent provision.
 
-These Terms of Use ("Terms") govern your access to and use of the SMIK-Af platform, including our mobile applications, websites, dashboards, APIs and related services.
+## 2. Platform Role
 
-By creating an account, registering a school, or otherwise using SMIK-Af, you agree to be legally bound by these Terms.
+SMIK-Af provides school-management technology. It is not a school, examining body, medical provider, bank, emergency service, transport operator, law-enforcement body, or substitute for professional judgement. Schools remain responsible for education, admissions, grading, discipline, safeguarding, employment, health decisions, transport operations, record accuracy, and legal compliance.
 
-If you do not agree with these Terms, you should not use the Platform.
+## 3. Eligibility and Minors
 
----
+Users must have legal capacity or be properly authorised by a school, parent, or guardian. Schools must determine the lawful minimum age and authorisation requirements in their country. A child must not create or use an independent account where local law requires school or guardian involvement.
 
-# 2. About SMIK-Af
+## 4. Accounts and Roles
 
-SMIK-Af is a cloud-based school management and information platform designed to help educational institutions across Africa manage academic, administrative, financial, health, communication and operational activities through secure digital school environments.
+Provide accurate information, use only your assigned role, protect credentials, and report compromise promptly. Accounts are personal unless expressly designated as institutional service accounts. You must not share credentials, bypass permissions, impersonate another person, or access information unrelated to your duties.
 
-SMIK-Af provides technology services and is not an educational institution.
+Schools control user invitations, roles, family links, and most school records. SMIK-Af may verify, suspend, reject, or revoke accounts and school registrations to protect users, enforce policy, investigate risk, or comply with law.
 
----
+## 5. School Obligations
 
-# 3. Eligibility
+Schools must maintain lawful authority to use the Platform; provide privacy notices; obtain necessary parent, guardian, employee, or student authorisations; configure least-privilege access; maintain accurate records; train personnel; protect exports; respond to rights requests; follow safeguarding duties; and comply with education, employment, health, consumer, financial, and data-protection law.
 
-You may use SMIK-Af only if you:
+## 6. Acceptable Use
 
-- are legally permitted to use our services;
-- provide accurate registration information;
-- comply with these Terms and applicable laws.
+Users must comply with the Acceptable Use & Community Guidelines. Prohibited conduct includes unauthorised access, malware, scraping, security testing without permission, harassment, exploitation, grooming, bullying, fraud, academic dishonesty, dangerous content, unlawful discrimination, exposure of confidential records, infringement, spam, and attempts to disrupt or reverse engineer the Platform except where law expressly permits.
 
-Parents, guardians or schools are responsible for accounts created for minors where required by law.
+## 7. Forums, Messages and User Content
 
----
+Users retain ownership of lawful content they submit. They grant SMIK-Af and the school a non-exclusive, limited licence to host, reproduce, format, transmit, moderate, and display that content only to operate, protect, and improve the Platform and meet legal duties.
 
-# 4. User Accounts
+Do not upload content without authority. Forum and messaging features are not private emergency channels. Content may be moderated, restricted, preserved, or disclosed under the Community Guidelines and applicable law. Users remain responsible for their submissions.
 
-Users are responsible for:
+## 8. Academic Records and Reports
 
-- maintaining accurate account information;
-- protecting their passwords;
-- safeguarding login credentials;
-- notifying SMIK-Af of any suspected unauthorized access.
+Grades, attendance, report cards, promotions, and academic reports are prepared or approved by schools. SMIK-Af does not certify their accuracy or legal status. Users must report errors to the school. Generated documents may require school signatures, stamps, verification, or correction before official use.
 
-You are responsible for all activities conducted through your account.
+## 9. Health, Safety and Emergencies
 
----
+Health modules support school recordkeeping and do not provide diagnosis or treatment. Transport maps and location may be delayed or inaccurate and must not replace driver, school, guardian, or emergency-service judgement. For immediate danger or medical need, contact local emergency services and the responsible school.
 
-# 5. School Registration
+## 10. Payments and Subscriptions
 
-Schools may apply to join SMIK-Af by submitting an application through the Platform.
+Payments and subscriptions are governed by the Payments, Refunds & Cancellations Policy and any school agreement. Third-party processors may impose additional terms. SMIK-Af may suspend paid functions for overdue amounts after required notice, but will handle access to exportable school data as required by contract and law.
 
-Submission of an application does not guarantee approval.
+## 11. Privacy and Data Protection
 
-Each application is reviewed by the SMIK-Af Platform Administration team before access is granted.
+The Privacy Policy, Child & Student Privacy Notice, Data Processing Agreement, Retention Schedule, and applicable school notice govern personal information. Users must not use Platform data for unrelated marketing, surveillance, discrimination, or personal purposes.
 
-Schools must provide truthful and accurate information throughout the registration process.
+## 12. Intellectual Property
 
----
+SMIK-Af and its licensors own the Platform software, design, branding, documentation, and platform-created materials. These Terms grant a limited, revocable, non-transferable right to use the Platform for authorised educational and administrative purposes. School data and user content remain owned by their lawful owners.
 
-# 6. Platform Approval
+## 13. Third-Party Services
 
-SMIK-Af reserves the right to:
+The Platform may depend on authentication, cloud hosting, payment, mapping, device, and app-store services. Their availability and separate terms may affect features. SMIK-Af is responsible only to the extent required by applicable law and its direct agreements.
 
-- approve applications;
-- reject applications;
-- request additional documentation;
-- suspend applications pending verification;
-- revoke approval where false information is discovered.
+## 14. Availability and Changes
 
-Approval decisions are made at the sole discretion of SMIK-Af.
+We aim to provide a reliable service but do not promise uninterrupted or error-free operation. Maintenance, connectivity, cyber incidents, force majeure, provider outages, school configuration, or device limitations may affect service. We may change features to improve safety, lawfulness, security, or performance and will provide notice where contract or law requires.
 
----
+## 15. Suspension and Termination
 
-# 7. User Roles
+SMIK-Af or a school may restrict access for policy violations, security risk, unlawful use, role changes, non-payment, safeguarding concerns, or legal requirements. Where appropriate, users will receive notice and an opportunity to respond. Serious safety or security cases may require immediate action.
 
-The Platform supports multiple user roles including:
+Users may request account deletion under the Account & Data Deletion Policy. School records may remain under school control or legal retention duties after account closure.
 
-- Platform Administrators
-- School Administrators
-- Teachers
-- Students
-- Parents
-- Guardians
-- Accountants
-- Librarians
-- Nurses
-- ICT Officers
-- Security Personnel
-- Administrative Staff
-- Alumni
-- Other authorised users.
+## 16. Disclaimers
 
-Each role is granted only the permissions necessary for its responsibilities.
+To the maximum extent permitted by mandatory law, the Platform is provided on an "as available" basis. SMIK-Af does not guarantee a particular educational, financial, disciplinary, employment, health, transport, or regulatory outcome. Nothing excludes warranties or consumer rights that cannot lawfully be excluded.
 
----
+## 17. Liability
 
-# 8. Responsibilities of the SMIK-Af Platform Administrator
+Nothing limits liability for fraud, wilful misconduct, death or personal injury caused by negligence where such limitation is prohibited, child-safety duties that cannot be excluded, or any other liability that mandatory law does not permit us to limit.
 
-The SMIK-Af Platform Administrator is responsible for maintaining the overall integrity, security and reliability of the Platform.
+Subject to those exceptions, SMIK-Af is not liable for indirect or consequential loss, loss caused by unlawful school instructions, inaccurate school records, user credential sharing, unsupported devices, or third-party connectivity. Any contractual cap applicable to a school is stated in the School SaaS Agreement. Consumer and child rights remain unaffected.
 
-Platform Administrators may:
+## 18. Indemnity
 
-- review school applications;
-- approve or reject schools;
-- monitor platform activity;
-- investigate abuse;
-- suspend accounts;
-- restore accounts where appropriate;
-- enforce Platform policies;
-- provide technical support;
-- improve system performance;
-- manage subscriptions;
-- monitor security incidents.
+To the extent lawful, an institutional customer will protect SMIK-Af against third-party claims resulting from its unlawful data, instructions, permissions, or material breach. This does not apply to the extent a claim results from SMIK-Af's breach, negligence, or unlawful conduct. Individual consumers and children are not required to provide an indemnity where prohibited or unfair.
 
-Platform Administrators do not participate in the day-to-day management of individual schools.
+## 19. Governing Law and Disputes
 
----
+The School SaaS Agreement identifies governing law for institutional customers. For individual users, mandatory law and courts in the user's country remain available where they cannot be displaced. Parties should first send a written complaint to **office.smikaf@gmail.com** and allow a reasonable opportunity to resolve it. This does not prevent urgent safeguarding, regulatory, or court action.
 
-# 9. Responsibilities of School Administrators
+## 20. Changes and Acceptance
 
-School Administrators are responsible for:
+We may update these Terms. Material changes will receive reasonable notice and renewed acceptance where required. Continued use after the effective date indicates acceptance only where legally valid. If you disagree, stop using the Platform and request account closure or contact your school.
 
-- managing their school's environment;
-- maintaining accurate records;
-- assigning staff roles;
-- protecting student information;
-- obtaining required permissions;
-- ensuring appropriate use of the Platform;
-- managing subscriptions and billing where applicable.
+## 21. Contact
 
----
-
-# 10. Responsibilities of Staff
-
-Teachers, accountants, librarians, nurses and other staff members must:
-
-- access only information necessary for their duties;
-- protect confidential information;
-- use the Platform professionally;
-- comply with school policies;
-- report security concerns promptly.
-
----
-
-# 11. Responsibilities of Parents and Students
-
-Parents and students agree to:
-
-- provide accurate information;
-- protect account credentials;
-- respect other users;
-- use communication features responsibly;
-- comply with school rules while using the Platform.
-
----
-
-# 12. Acceptable Use
-
-Users agree to use SMIK-Af only for lawful educational and administrative purposes.
-
-You agree not to:
-
-- impersonate another person;
-- upload false information;
-- interfere with Platform operations;
-- distribute malware;
-- attempt unauthorized access;
-- misuse student information;
-- violate intellectual property rights;
-- harass or abuse other users.
-
----
-
-# 13. School Data Ownership
-
-Educational records uploaded by participating schools remain the property of those schools.
-
-SMIK-Af provides secure technology infrastructure for processing and storing such information but does not claim ownership of school records.
-
-Schools remain responsible for the legality, accuracy and management of their data.
-
----
-
-# 14. Intellectual Property
-
-All trademarks, software, designs, logos, graphics, source code, documentation and content belonging to SMIK-Af remain the exclusive property of SMIK-Af or its licensors.
-
-Users may not copy, modify, distribute, reverse engineer or commercially exploit any part of the Platform without prior written permission.
-
----
-
-# 15. Subscriptions and Payments
-
-Certain Platform features may require paid subscriptions.
-
-Schools are responsible for maintaining active subscriptions where applicable.
-
-Failure to pay subscription fees may result in suspension or restriction of premium features.
-
-Subscription fees are generally non-refundable except where required by applicable law or expressly stated otherwise.
-
----
-
-# 16. Privacy
-
-Your use of SMIK-Af is also governed by our Privacy Policy.
-
-By using the Platform, you acknowledge that personal information may be processed in accordance with that Privacy Policy.
-
----
-
-# 17. Service Availability
-
-While SMIK-Af aims to provide reliable services, uninterrupted access cannot be guaranteed.
-
-The Platform may occasionally become unavailable due to:
-
-- maintenance;
-- upgrades;
-- technical failures;
-- security incidents;
-- internet connectivity issues;
-- events beyond our reasonable control.
-
----
-
-# 18. Suspension and Termination
-
-SMIK-Af reserves the right to suspend or terminate access where users:
-
-- violate these Terms;
-- engage in fraudulent activities;
-- compromise Platform security;
-- misuse educational records;
-- provide false information;
-- fail to comply with applicable laws.
-
-Schools may also request account closure, subject to applicable legal and contractual obligations.
-
----
-
-# 19. Limitation of Liability
-
-To the fullest extent permitted by law, SMIK-Af shall not be liable for indirect, incidental, consequential or special damages arising from the use or inability to use the Platform.
-
-Nothing in these Terms limits liability where such limitation is prohibited by law.
-
----
-
-# 20. Indemnification
-
-You agree to indemnify and hold harmless SMIK-Af, its officers, employees, partners and affiliates from claims, damages, liabilities and expenses arising from:
-
-- your misuse of the Platform;
-- violation of these Terms;
-- infringement of third-party rights;
-- unlawful activities conducted through your account.
-
----
-
-# 21. Changes to These Terms
-
-SMIK-Af may update these Terms periodically.
-
-Material changes will be communicated through the Platform or our official website.
-
-Continued use of SMIK-Af after updates constitutes acceptance of the revised Terms.
-
----
-
-# 22. Governing Law
-
-These Terms shall be governed by the applicable laws of the jurisdiction in which SMIK-Af operates, unless otherwise required by mandatory local laws.
-
-Users remain responsible for complying with the laws applicable in their own jurisdictions.
-
----
-
-# 23. Contact Us
-
-Questions regarding these Terms may be directed to:
-
-**SMIK-Af**  
-School Management and Information Kit – Africa
-
-**Email:** office.smikaf@gmail.com
-
----
-
-# 24. Acceptance
-
-By creating an account or using SMIK-Af, you confirm that you have read, understood and agreed to these Terms of Use.
-
-If you do not agree to these Terms, you should discontinue use of the Platform immediately.
+Questions may be sent to **office.smikaf@gmail.com**. Do not send passwords, payment-card credentials, or sensitive student or health records by ordinary email.

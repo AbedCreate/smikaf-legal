@@ -1,12 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://abedcreate.github.io/smikaf-legal/</loc>
-  </url>
-  <url>
-    <loc>https://abedcreate.github.io/smikaf-legal/privacy-policy.html</loc>
-  </url>
-  <url>
-    <loc>https://abedcreate.github.io/smikaf-legal/terms-of-use.html</loc>
-  </url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/privacy-policy.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/terms-of-use.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/child-student-privacy-notice.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/acceptable-use-community-guidelines.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/account-data-deletion-policy.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/payments-refunds-policy.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/safeguarding-policy.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/accessibility-statement.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/copyright-policy.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/school-saas-agreement.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/data-processing-agreement.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/security-measures.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/data-retention-schedule.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/subprocessor-list.html</loc></url>
+  <url><loc>https://abedcreate.github.io/smikaf-legal/consent-authorisation-framework.html</loc></url>
 </urlset>
