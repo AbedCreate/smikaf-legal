@@ -81,7 +81,7 @@ function markdownToHtml(markdown) {
 }
 
 function navigation(activePage) {
-  const links = [['home', 'index.html', 'Home'], ['privacy-policy', 'privacy-policy.html', 'Privacy'], ['terms-of-use', 'terms-of-use.html', 'Terms']];
+  const links = [['home', 'index.html', 'Home'], ['privacy-policy', 'privacy-policy.html', 'Privacy'], ['terms-of-use', 'terms-of-use.html', 'Terms'], ['guide', 'guide.html', 'User Guide']];
   return links.map(([key, href, label]) => `<a href="${href}"${activePage === key ? ' aria-current="page"' : ''}>${label}</a>`).join('\n');
 }
 
