@@ -11,7 +11,6 @@ Keep information only for a defined educational, contractual, safety, audit, or 
 - Account profiles and school links: while active, then up to 30 days for ordinary deletion processing.
 - Academic and attendance records: while the student attends plus the period selected by the School under national education law.
 - Report cards and official results: as official school records under national law.
-- Health records: while needed for care and the period required by health or education law.
 - Financial invoices, payments, receipts, and refunds: the statutory accounting and tax period in the relevant country.
 - Forum posts, comments, chats, notices, and uploads: while active and useful, then according to school policy or deletion request.
 - Transport location: the shortest practical period for safety and dispute needs; precise location should not become a permanent student-history record without lawful need.

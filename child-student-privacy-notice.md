@@ -8,11 +8,11 @@ SMIK-Af helps schools manage learning and school activities. This notice explain
 
 ## 2. What We May Hold
 
-A school may use SMIK-Af for a student's name, contact details, photograph, class, attendance, assignments, marks, report cards, behaviour, awards, fees, health needs, library activity, hostel information, transport location, complaints, safety incidents, messages, and forum activity. The app also creates login, security, and audit records.
+A school may use SMIK-Af for a student's name, contact details, photograph, class, attendance, assignments, marks, report cards, behaviour, awards, fees, library activity, hostel information, transport location, complaints, safety incidents, messages, and forum activity. The app also creates login, security, and audit records.
 
 ## 3. Why It Is Used
 
-Information is used to teach and support students, communicate with families, keep school records, protect health and safety, organise school services, collect fees, investigate concerns, and secure the Platform. Student information is not sold and is not used for behavioural advertising.
+Information is used to teach and support students, communicate with families, keep school records, protect safety, organise school services, collect fees, investigate concerns, and secure the Platform. Student information is not sold and is not used for behavioural advertising.
 
 ## 4. Who Can See It
 
@@ -26,9 +26,9 @@ Students and families may ask the school what it holds, correct inaccurate infor
 
 Never post passwords, home addresses, health details, private school records, sexual content, threats, or another person's image without permission. School and platform moderators may review or remove content for safety. Report bullying, grooming, exploitation, threats, or inappropriate contact immediately to a trusted adult and the school.
 
-## 7. Location and Health
+## 7. Location
 
-Transport location may be visible to authorised users when a school enables tracking. It may be delayed and is not an emergency service. Health information should be entered only by authorised persons and used only for student care, safety, and lawful school administration.
+Transport location may be visible to authorised users when a school enables tracking. It may be delayed and is not an emergency service.
 
 ## 8. Safety and Help
 

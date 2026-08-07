@@ -27,7 +27,6 @@ Children should receive age-appropriate explanations and have their views consid
 Schools must assess and document authority for:
 
 - Account creation and family linking.
-- Health profiles, medication, clinic records, and emergency contacts.
 - Live transport location and access by family or staff.
 - Photographs, profile images, publications, and promotional media.
 - Forums, alumni directories, and optional community participation.

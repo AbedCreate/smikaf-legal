@@ -42,7 +42,7 @@ Grades, attendance, report cards, promotions, and academic reports are prepared 
 
 ## 9. Health, Safety and Emergencies
 
-Health modules support school recordkeeping and do not provide diagnosis or treatment. Transport maps and location may be delayed or inaccurate and must not replace driver, school, guardian, or emergency-service judgement. For immediate danger or medical need, contact local emergency services and the responsible school.
+Transport maps and location may be delayed or inaccurate and must not replace driver, school, guardian, or emergency-service judgement. For immediate danger, contact local emergency services and the responsible school.
 
 ## 10. Payments and Subscriptions
 

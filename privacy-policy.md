@@ -18,7 +18,7 @@ Schools must have a lawful basis to upload and use information, provide required
 
 ## 3. People Covered
 
-This Policy covers students, children, parents, guardians, applicants, teachers, staff, alumni, school owners and administrators, visitors, drivers, health personnel, finance personnel, librarians, security personnel, platform administrators, and other authorised users.
+This Policy covers students, children, parents, guardians, applicants, teachers, staff, alumni, school owners and administrators, visitors, drivers, finance personnel, librarians, security personnel, platform administrators, and other authorised users.
 
 ## 4. Information We Process
 
@@ -29,7 +29,6 @@ Depending on enabled modules and user role, we may process:
 - **School and admissions data:** school registration, accreditation, location, applications, admissions, class, programme, department, house, and promotion or graduation history.
 - **Academic data:** attendance, assignments, lesson notes, timetables, marks, examinations, report cards, teacher comments, awards, leadership roles, and learning records.
 - **Conduct and safeguarding data:** behaviour, disciplinary records, complaints, incidents, gate passes, visitor logs, staff conduct, safeguarding reports, and related evidence.
-- **Health data:** allergies, blood group, medical conditions, medication, vaccination information, clinic visits, first aid, and emergency contacts when the school enables health functions.
 - **Financial data:** fees, invoices, scholarships, payments, receipts, refunds, ledgers, subscriptions, transaction references, and billing contacts. Payment-card credentials are handled by the payment processor and are not intended to be stored by SMIK-Af.
 - **Communications and content:** notices, appointments, support tickets, school inbox messages, forum posts, comments, reactions, chats, complaints, letters, files, photographs, and other uploads.
 - **Operations data:** hostel allocation and incidents, library catalogue and borrowing records, transport routes, vehicles, trips, driver records, and live or recent location when transport tracking is enabled.
@@ -42,7 +41,7 @@ Information comes from users, parents or guardians, participating schools, autho
 
 ## 6. Purposes and Legal Bases
 
-We process information to provide and administer accounts; deliver academic and school operations; link authorised family members; process payments; enable communications; protect children and users; provide health, transport, hostel, library, security, and administrative functions; authenticate users; prevent fraud and abuse; maintain auditability; provide support; comply with law; enforce agreements; and improve reliability.
+We process information to provide and administer accounts; deliver academic and school operations; link authorised family members; process payments; enable communications; protect children and users; provide transport, hostel, library, security, and administrative functions; authenticate users; prevent fraud and abuse; maintain auditability; provide support; comply with law; enforce agreements; and improve reliability.
 
 The legal basis depends on local law and may include performance of a contract, steps requested before a contract, legal obligation, public or educational functions, legitimate interests, protection of vital interests, and consent. Sensitive and child data is processed only where an additional lawful condition or authorisation exists. Schools must identify their applicable basis.
 
