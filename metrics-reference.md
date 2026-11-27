@@ -14,7 +14,7 @@ This page explains, in plain language, exactly what each number means wherever y
 
 **Grade distribution** — a breakdown of how many scores in the scope fell into each grade (A, B, C, and so on), using your school's currently active Grading Scale.
 
-**Class Ranking** — where a student stands compared to their own classmates, based on their overall term performance.
+**Class Ranking** — where a student stands compared to their own classmates, based on their overall term performance. Only subjects the student actually has a score for are counted, so a student who doesn't take an elective is not marked down for it. Your school can rank on all subjects, on core subjects only, or on a student's best few subjects.
 
 **Subject Ranking** — where a student (or a whole class) stands in one specific subject, compared to everyone else taking that subject.
 
@@ -32,7 +32,7 @@ Teacher Performance is an analytics tool, not a punitive measure — it exists t
 
 **Improvement** — this term's pass rate minus the teacher's own pass rate from the immediately preceding tracked term. Shows "New" instead of a number when there's no prior term to compare against.
 
-**Attendance compliance** — the percentage of days a teacher marked their class's attendance on time, without needing the system's automatic fallback to step in.
+**Attendance compliance** — for class teachers only: of the class registers they were required to submit, the percentage they actually submitted. Registers are never submitted automatically, so a missing register counts against it.
 
 **Lesson note compliance** — the percentage of expected lesson notes a teacher submitted on time.
 
@@ -61,3 +61,13 @@ A category showing "N/A" for a particular teacher means that category genuinely 
 **Grading bands** — the score ranges that map to each letter/number grade (e.g. 80–100% = A1). Bands must cover the full 0–100% range with no gaps, and every grading scale is versioned so a score is always graded — and stays graded, permanently — by the exact version of the scale that was active when it was calculated.
 
 **Promotion Rules** — the school-wide criteria (minimum overall average, minimum subject pass mark, maximum number of failed subjects still allowed) that the Academic Year Transition uses to decide, automatically and consistently, whether each student is promoted, held back, or moved on a probationary basis.
+
+## Intelligence Centre
+
+**Pass rate and average score** — calculated the same way as in Academic Rankings, for the terms and classes you filter to.
+
+**Performance by gender** — average scores for male, female and unspecified students, with how many scores each figure is based on. Students with no gender recorded are shown separately, never guessed.
+
+**Digital adoption** — how many people at the school have activated their accounts, and how many still need to.
+
+**Predictive insights** — early warning signs (for example falling attendance or performance) that school leaders may want to follow up.

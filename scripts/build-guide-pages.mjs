@@ -3,15 +3,16 @@ import { readFile, writeFile } from 'node:fs/promises';
 const siteUrl = 'https://abedcreate.github.io/smikaf-legal';
 
 export const documents = [
-  ['getting-started', 'Getting Started', 'Installing the app, signing in for the first time, and finding your way around.'],
-  ['guide-admin', 'School Administrator Guide', 'Every module on the School Administrator dashboard, from Manage Students to Audit Logs.'],
-  ['guide-staff', 'Teacher & Staff Guide', 'Entering scores, marking attendance, messaging, and everything else staff use day to day.'],
-  ['guide-student', 'Student Guide', 'Report cards, Competitive Insight, messaging, and your profile.'],
-  ['guide-parent', 'Parent Guide', 'Linking to your child, report cards, payments, and messaging teachers.'],
-  ['common-features', 'Features Everyone Uses', 'Digital ID, notifications, and your profile — the same for every role.'],
-  ['getting-help', 'Getting Help', 'What to do, and what to have ready, if something isn’t working.'],
+  ['getting-started', 'Getting Started', 'Installing the app, activating your account with a school code, signing in, and finding your way around.'],
+  ['guide-admin', 'School Administrator Guide', 'Admissions and activation codes, classes, Academic Office, report cards, attendance, finance, operations and reports.'],
+  ['guide-staff', 'Teacher & Staff Guide', 'Checking in, class registers, scores, assignments, lesson notes, and the tools for every other staff role.'],
+  ['guide-student', 'Student Guide', 'Report cards, attendance, timetable, assignments, fees, hostel, library and messaging.'],
+  ['guide-parent', 'Parent Guide', 'Linking to your child, progress reports, attendance, fees, books, allergies, appointments and messaging.'],
+  ['guide-alumni-visitors', 'Alumni & Visitors Guide', 'The alumni network, and booking appointments with a school as a visitor or supplier.'],
+  ['common-features', 'Features Everyone Uses', 'My ID, notifications, messages and forums, calendar, working offline, and settings.'],
+  ['getting-help', 'Getting Help', 'Answers to common questions, and what to have ready if something is not working.'],
   ['glossary', 'Glossary of Terms', 'Plain-language definitions of the terms used across SMIK-Af.'],
-  ['metrics-reference', 'Analytics & Metrics Reference', 'What every number means across Academic Rankings, Teacher Performance, and House Analytics.'],
+  ['metrics-reference', 'Analytics & Metrics Reference', 'What every number means in Academic Rankings, Teacher Performance, House Analytics and the Intelligence Centre.'],
 ];
 
 function escapeHtml(value) {

@@ -1,137 +1,173 @@
 # School Administrator Guide
 
-As a School Administrator, you have full control over your school's presence on SMIK-Af — people, academics, finance, communication, and configuration. This guide walks through every module on your dashboard.
+This guide is for school leaders: proprietors, headteachers, school administrators and admin delegates. It walks through every module on the administrator dashboard. Other staff whose role opens this dashboard see only the tools their role allows.
 
 ## Your Dashboard
 
-Your dashboard gives you an at-a-glance view of your school: student and staff counts, today's and this month's registrations, pending items needing your attention (school requests, support tickets, compliance cases), and a 7-day registration trend. Tap any card to jump straight into that module.
+The top of your dashboard summarises your school: students, staff, classes and the current term. Below it, every module is a tile in alphabetical order. Tap a tile to open it.
 
-## Managing Students
+Your school's modules are chosen when the school is set up. If a module is switched off, its tile does not appear. Contact SMIK-Af to change which modules your school uses.
 
-Manage Students is your full student roster.
+## If SMIK-Af Set Up Your School
 
-- **Search & filter** — find a student instantly by name, ID number, or class; filter the whole list by House.
-- **Bulk import** — upload a CSV of students at once (name, class, parent contact, admission number, House, etc.) instead of adding them one by one. The importer checks your file for problems (missing fields, invalid class or House names) and shows you exactly what to fix before anything is saved.
-- **Per-student actions** — tap the menu on any student to: assign/change their class, manage prefect positions, transfer their House, send an official letter (if you have that permission), or suspend/reactivate their account.
-- **Suspending an account** — blocks that student from signing in until you reactivate them, without deleting any of their records. Use the same menu to reverse it at any time.
-- **Select mode** — tick multiple students to perform bulk actions together.
+When the SMIK-Af team prepares a school for you, your leaders are invited by SMS with an activation code. After you activate:
 
-## Managing Staff
+- Open Admissions and check the records SMIK-Af imported for you (students, staff and parents).
+- Tap "Confirm records". Until you do, nobody else at your school receives an activation code, so nothing goes out before you have checked it.
 
-Manage Staff lists every teacher and non-teaching staff member at your school, with the same search/filter tools as Manage Students.
+While SMIK-Af staff help set up your school, a yellow "SMIK-Af setup mode" bar shows at the top of their screen.
 
-- **Roles & positions** — assign teaching subjects, departments, and classes to teachers; assign prefect-style staff positions.
-- **Admin Delegate** — you can temporarily grant a trusted staff member the exact same administrative powers as yourself (useful when you're away). This can be revoked at any time and only ever applies to one person at a time.
-- **Suspend / Reactivate** — the same account-suspension control available for students, reachable from each staff member's action menu.
-- **Send letters** — issue an official staff letter (e.g. a memo, warning, or commendation) directly from a staff member's row, if you hold that permission.
+## Admissions: Adding People
 
-## Classes & Subjects
+Admissions is where people join your school.
 
-Each class has its own profile: class teacher, list of students, subjects taught, and (for a terminal/final-year class) its "promotes to" destination for the next academic year. From here you can also open a class's own attendance, forum, and timetable.
+- **Add Student** — create one student record. A parent contact can be added now or later from the student's profile.
+- **Add Staff** — register one teacher or non-teaching staff member.
+- **Import Students / Import Staff** — upload a CSV file of many people at once. Any spreadsheet works: you match its columns to SMIK-Af fields, then the app checks every row and shows what will be imported and what will be skipped, before anything is saved. Download the CSV template if you want a ready layout.
+- **Past imports and admissions** — every earlier import, with totals. An import can be rolled back: this removes the accounts it created that nobody has activated yet.
+
+Tips for student imports:
+
+- The class is required and must already exist (create classes first).
+- A missing or invalid parent phone number never stops a student from being imported. The student is added without it, and you can add the parent later.
+- Staff imports need a phone number for each person, because staff confirm their account by SMS.
+
+## Activation Codes
+
+Everyone you add gets a personal activation code (valid 14 days) that they use in the app to set up their own account.
+
+- **Staff** receive their code by SMS as soon as they are added.
+- **Students and parents never receive codes automatically.** Send them when you are ready: in Manage Students, tap the SMS icon and choose "Send codes to all parents" or "Send codes to all students". To send to one person, use the menu on their row or profile.
+- A student's code goes to the phone number recorded for that student, usually a guardian's.
+- In Admissions, Activation codes lists every valid code. You can download them as a CSV or share them, to hand out by WhatsApp, phone call or printed notice. "Pending accounts needing codes" lets you issue a fresh code to anyone who doesn't have one.
+- Sending again always issues a new code; the old one stops working.
+
+## Manage Students
+
+- Search by name, ID number or class, and filter by House.
+- The menu on each student lets you change their class, manage prefect positions, move House, send codes, send an official letter, and suspend or reactivate their account.
+- A suspended student cannot sign in, but none of their records are deleted.
+- Tap "Select students" to act on several at once (for example, assign a House).
+- Tap a student to open their profile: details, guardians, report cards, attendance, fees and conduct.
+
+## Manage Staff
+
+- Search and filter every teaching and non-teaching staff member.
+- Assign roles, departments, classes and subjects.
+- **Admin Delegate** — give one trusted staff member the same powers as a school administrator, for example while you are away. You can remove it at any time.
+- Suspend or reactivate an account, send codes, and issue official letters (memos, commendations, warnings).
+
+## Classes
+
+- Tap + to create a class (for example Form 1A or JHS 2). Grade level and academic level are optional but help with promotion and assessment.
+- Open a class to set its class teacher, subjects and subject teachers, its promotion pass mark, and whether it is a terminal (final) class or which class it promotes into.
+- Students who asked to join a class appear under Pending join requests for you to approve or reject.
+- A class can be archived (history kept, no new attendance) or deleted if it has no linked records.
+- From a class you can also open its attendance register, report cards, timetable, assignments and class forum.
 
 ## Academic Office
 
-Academic Office is the control centre for everything that governs grading, assessment, and promotion across your school. Nothing here is optional guesswork by a teacher — once you configure it, it becomes the single source of truth every report card, score entry screen, and ranking calculation reads from.
+Academic Office is the single source of academic rules for the whole school. Report cards, score sheets and rankings all read from it.
 
-**Academic Terms.** Create and manage the school's terms/semesters (name, academic year, start/end dates). A term can be locked once its results are finalised, preventing further changes to scores for that term. In the Academic Terms list, only the Active term is shown expanded — every other term folds down to a single line and expands when you tap it.
-
-**Grading System.** Define the grade bands your school uses (e.g. A1–F9, or a 1–9 WAEC-style scale) — each band's score range, letter/number grade, and remark. Grading scales are versioned: editing and republishing a scale creates a new version, and every score ever saved permanently remembers exactly which version graded it, so old report cards never silently change. Grade bands must cover the entire 0–100% range with no gaps — if a teacher enters a score that falls between two bands, the app will flag it rather than guess.
-
-**Assessment Templates.** Define how Continuous Assessment (CA) and Examination scores are weighted and structured for each subject/class/term — for example, CA activities like classwork, homework, and tests, each with its own maximum score, contributing 30% of the final grade, with the exam contributing 70%. A template must be Published before teachers can use it to enter scores.
-
-**Promotion Rules.** Configure the rules that decide whether a student is promoted, held back, or moves on a probationary basis at the end of the year — e.g. minimum overall average, minimum subject pass mark, and how many subjects a student may fail and still be promoted.
-
-**Academic Year Transition (the "Transit" tab).** The formal, guided process for promoting every student to their next class at the end of the academic year. Promotion decisions are entirely rule-based (from Promotion Rules above), never a teacher's personal judgement, and classes are processed from the highest class downward so a lower class is never moved into a spot that hasn't been vacated yet.
-
-1. Choose the term you're promoting from and tap Generate Preview.
-2. Review the full preview — who is promoted, held back, or graduating — before anything is written.
-3. Approve to execute. Every action is logged in a permanent audit trail, and promotion letters can be generated for affected students/parents.
-
-A transition can be rolled back if something was configured incorrectly — talk to SMIK-Af support if you need this.
+- **Academic Terms** — create terms with start and end dates, and set which one is active. Only the active term is shown expanded.
+- **Lunch Break and Snack Break** — the school's break times.
+- **Attendance Deadline** — the time by which class registers should be submitted. A register submitted after it is marked late; a missing register stays pending. Registers are never submitted automatically.
+- **Grading System** — one card per grade band (range, grade, remark). Bands must cover 0 to 100 with no gaps. Grading scales are versioned, so a report card always keeps the grade it was given.
+- **Academic Assessment Templates** — how Continuous Assessment (CA) and the examination are weighted for each class, subject and term. Teachers can only enter scores once a template is published.
+- **Pre-School Assessment Setup** — developmental assessments for pre-school classes instead of scored report cards.
+- **Conduct Ratings** — the list of conduct ratings teachers choose from, best to worst.
+- **Promotion Rules** — minimum overall average, minimum attendance, required conduct rating, minimum number of subjects to pass, core subjects that must be passed, and whether promotion on probation is allowed.
+- **Teacher Performance Settings** — the weightings and thresholds behind Teacher Performance (see the Analytics & Metrics Reference).
+- **House Management** — create Houses, assign House staff and captains, award or deduct points with a reason, and move students between Houses.
+- **Academic Year Transition** — promotes every student at the end of the year using your Promotion Rules. You see a full preview (promoted, held back, graduating) before anything changes, classes are processed from the highest down, and every step is recorded.
 
 ## Report Cards
 
-Once teachers have entered scores, report cards are compiled automatically from Academic Office's grading rules — no manual grade entry, ever.
+Teachers enter scores; report cards are built from them automatically using your grading rules.
 
-- **Class Report Cards** — see every student's report status for a class/term at a glance: not started, in progress, or fully scored.
-- **Publishing** — a report card only becomes visible to its student/parent once you publish it.
-- **Force Push** — an administrator/leadership-only action that publishes every unpublished report card for a class and term exactly as it stands, even if a few subject teachers haven't finished entering scores yet. Those subjects simply stay open for the remaining teachers to fill in — any subject a teacher saves afterward lands directly on the now-published report and is visible immediately, with no further action needed from you.
-- **PDF export** — every report card can be downloaded/shared as a branded PDF, with your school's crest and colours.
-- **Promotion status & remarks** — report cards show attendance summary, conduct ratings, the headteacher's remark, and (once decided) promotion status for the term.
+1. Open a class, then Report Cards. Subject completion shows how many students each subject has scored.
+2. Publish a single report with "Push to student & parent", or use "Publish All Ready" to publish every complete report for the term.
+3. "Force Push" publishes every unpublished report for the term as it stands, even if some subjects are still missing. Those subjects stay open: when a teacher saves them later, they appear on the published report straight away.
+4. A published report can be unpublished, and a report card can be deleted if it was created by mistake.
 
-## Academic Rankings
+Every report card can be downloaded as a PDF with your school's crest. It shows grades, attendance, conduct, remarks and, once decided, promotion status.
 
-Automatically calculated whenever report cards are published — you never trigger this manually. See the Analytics & Metrics Reference guide for exactly what each ranking number means.
+## Academic Rankings and Awards
 
-- **Class Ranking** — where each student stands within their own class.
-- **Subject Ranking** — top performers in a specific subject, school-wide or per class.
-- **School-wide statistics** — highest/lowest/median/mean scores, pass/fail rates, and grade distribution for any scope.
-- **Most Improved** — term-to-term comparison highlighting students whose performance rose the most.
+Rankings are worked out automatically when report cards are published: class position, subject position, school-wide statistics and Most Improved. Only subjects a student actually has a score for are counted, so a student who does not take an elective is not marked down for it.
 
-Students and parents see a simplified "Competitive Insight" version of this on the student's own profile — their position and how it's trending — without needing to browse the full rankings tool.
+From Academic Rankings you can also generate Merit Awards and the Honour Roll for a term. Recipients are picked from their real records, and awards appear on their profile. Students and parents see a simpler Competitive Insight on the student's profile.
 
-## Attendance
+## Attendance Management
 
-Teachers mark daily attendance per class. As an administrator you can:
+- See every class register for a day: submitted, late or still pending. A pending register is not counted as an absence.
+- Filter by class, status or name, and print or export.
+- Tap "Nudge parent" (or nudge every filtered absent student's parents at once) to ask families about absences.
+- Repeated absences and lateness in the period are highlighted.
+- Corrections to a submitted register need a reason and are recorded.
 
-- **Set an attendance deadline** — the time of day by which a class's attendance must be marked.
-- **Auto-generated attendance** — if a teacher misses the deadline, the system automatically marks the class present/absent based on your configured default, clearly labelled as system-generated on both the attendance screen and any reports built from it, so it's never confused with a teacher's own record.
+## Staff Attendance (My Check-In)
 
-## Houses
+- Staff tap CHECK IN when they arrive (and CHECK OUT if your school requires it). Location is used only at check-in, to confirm they are within the school's approved area.
+- In Settings, Staff Attendance Location sets the school's location, the allowed radius, reporting and late times, working days and whether check-out is required.
+- The staff attendance page shows today, this week or this month by status. A leader can correct a record (Present, Late, Absent, Excused, On Leave) with a reason. Absent means a working day with no check-in and no approved exception.
 
-If your school uses a House system for inter-house competition and pastoral care:
+## Timetable, Lesson Notes and Schemes of Learning
 
-- **House Management** — create Houses, assign a House Master, House Patron (from staff) and House Captain (from students), award/deduct points with a reason, upload a House badge, and transfer students between Houses.
-- **House Analytics** — compare Houses on points, membership, and other metrics over time.
+- **Timetable** — periods are added per class. A period becomes visible to students and parents once it is approved.
+- **Lesson Notes Review** — approve, return for revision, or reject the lesson plans teachers submit.
+- Teachers write Schemes of Learning for each class and subject for the academic year; you can view them with their status.
 
-## Merit Awards & Honour Roll
+## Finance & Accounts
 
-Configure award categories and criteria, then generate awards for a term — the system identifies qualifying students automatically from their real academic and behavioural records (never fabricated). Awards appear on the recipient's own profile.
+Finance & Accounts opens the finance dashboard (also used by account officers and cashiers).
+
+- **Bulk Invoice a Class** — bill every student in a class (or the whole school) for a term: description, amount or rate, billing frequency and due date. A mistaken batch can be withdrawn, which voids its unpaid invoices.
+- **Collect Fees** — enter a student's ID or admission number (or search by name), check it is the right student, then open their ledger and record a payment. Every payment produces a receipt you can print or share.
+- **Student Ledger** — a student's invoices, payments and outstanding balance. Invoices and payments can be voided with a reason; nothing is silently deleted.
+- **School Collections** — set up other things you collect for (PTA dues, sports levy, exam fees, feeding, transport and more), then bill students or collect payment for them.
+- **Expenses** — record what the school spends (category, vendor, method, reference) and void with a reason if needed.
+- **Pay Profiles and Payroll** — set each staff member's salary, allowances and deductions, then generate payroll for a period, review payslips, approve, and mark the run as paid.
+
+Payments recorded without internet are saved on the device and confirmed when it reconnects; until then they are marked as pending and are not in the confirmed totals.
+
+## School Operations
+
+- **Events & Operations** — plan school activities and see upcoming ones in a list or calendar.
+- **Store Room & Inventory** — keep a list of stock items, record stock in and stock issued out, and see the movement history and estimated value.
+- **Books & Stationery** — the list of books and stationery each class needs for a term. It can be copied to another year or class, and parents see it for their child.
+- **Canteen** — the weekly menu, who to serve (paid, sponsored or suspended, taken from Finance), and each student's allergies and diet. Parents can update allergies from their app, and the kitchen is notified.
+- **Library** — the catalogue (add books one by one or import them), lending and returns, and book requests.
+- **Hostel** — rooms, booking requests (approve, check in, check out) and hostel incidents.
+- **Transport** — vehicles, routes and a live map of buses while drivers share their position.
+- **Security** — visitor log, gate passes and incident reports (also on the security officer's dashboard).
+- **Holidays** — holidays and vacations that appear on calendars.
+- **School History** — a record of your school's milestones with photos and videos.
 
 ## Conduct Centre
 
-The school's behaviour/discipline case-management system.
+- File a case about a student or staff member, or a commendation. Add the people involved, priority, evidence (images and files), and mark it confidential if needed.
+- Every action on a case is recorded in its timeline.
+- The dashboard shows open cases and those needing your attention; analytics show trends.
+- Students, parents and staff can raise concerns from their own dashboards; these arrive here.
 
-- **Filing a case** — record an incident against a student or staff member, attach supporting evidence, set a priority, and choose from a full menu of follow-up actions (warnings, meetings, escalation, resolution, and more).
-- **Case timeline** — every action taken on a case is logged in order, so there's a complete, auditable history.
-- **Conduct Centre dashboard** — open cases, cases needing your attention, and quick filters by status/priority.
-- **Analytics** — trends and patterns across all cases for reporting purposes.
+## Parents, Appointments and Alumni
 
-A resolved case's outcome also quietly feeds the student's own Learning Support insight on their profile — helping identify students who may need extra support, without ever displaying raw case details outside Conduct Centre.
+- **Parent Requests** — parents asking to be linked to a child. Accept, reject, or ask for more information, and contact the parent by call, text or email.
+- **Appointments** — visitors' appointment requests. Approve, postpone, reschedule or reject; the app warns you about time clashes.
+- **Manage Alumni** — approve alumni applications, and decide whether alumni can browse the Alumni Directory and see each other's contact details.
 
-## Alumni Network
+## Communication
 
-When a student completes their final (terminal) class, they can be promoted directly to Alumni status — their academic history is preserved permanently, and they gain access to the Alumni Directory to reconnect with their old classmates and school. You control who can see alumni contact details via Alumni access settings.
+- **Messages** — your conversations. People can only message those they have a real relationship with at the school.
+- **Post Notice** — send a notice to an audience; mark it urgent for an emergency alert.
+- **School Forum and Staff Common Room** — discussion spaces for the school and for staff.
+- **Chat with SMIK-Af** — message the SMIK-Af team directly for help.
 
-## Finance
+## Reports & Analytics (Intelligence Centre)
 
-- **Invoicing** — create individual or bulk invoices for tuition and fees; bulk-created invoices are tagged with a batch so you can withdraw/cancel an entire mistaken batch at once (as long as none of them have been paid yet).
-- **Payments & Receipts** — record payments against invoices; every payment generates a branded PDF receipt automatically.
-- **Student Ledger** — a running statement of what each student's family owes and has paid, exportable as a branded PDF.
-- **Refunds & Payment Settings** — process refunds and configure how your school accepts payment.
+The Intelligence Centre gives an executive view of the school: academic performance, pass rates, attendance, digital adoption (who has activated), finance and operations. Filter by term and class, compare subjects and classes, and export as PDF or CSV or print.
 
-## Library
+## Settings
 
-Manage your library catalogue — add books individually or bulk-import a catalogue via CSV, and track borrowing.
-
-## Transport & Hostel
-
-- **Transport** — manage routes and vehicles; parents/students can see live pickup tracking on a map where enabled.
-- **Hostel** — manage room/bed bookings for boarding students, with a clear status view of availability.
-
-## Messaging & Broadcasts
-
-- **Direct Messages** — private 1:1 conversations are available between people who have a genuine relationship in the school (e.g. staff to staff, a teacher and their own student, classmates, school leadership and those they lead) — the app only opens a conversation where that relationship actually exists.
-- **Broadcast Composer** — send an announcement to a whole audience at once (the entire school, a class, a department, a House, a club, or a hand-picked list of people).
-- **School Chats** — an overview of all active conversations across your school, for oversight.
-
-## School Requests, Profile & Settings
-
-- **School Requests** — review and approve/reject applications from students or staff to formally join your school.
-- **School Profile** — your school's public-facing details: name, motto, crest/logo, and legal information.
-- **Settings** — school-wide configuration: prefect position lists, subject lists, region/town data used in forms, permission assignments for admin delegates, and more.
-
-## Reports, Analytics & Audit Logs
-
-- **Reports & Analytics** — exportable reports covering academics, finance, and conduct.
-- **Audit Logs** — a permanent, tamper-evident record of every significant administrative action taken in your school's account — who did what, and when.
+School Settings covers notifications, offline work, appearance (light or dark), account and security, the staff attendance location, and whether students can see their own Learning Support insight.

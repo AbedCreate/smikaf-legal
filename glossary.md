@@ -1,23 +1,41 @@
 # Glossary of Terms
 
-**Activation Code** — A one-time code given to you by your school to set up your account for the first time.
+**Activation code** — A 6-digit code your school gives you to set up your account. Valid for 14 days; sending a new one cancels the old one.
 
-**CA (Continuous Assessment)** — Scores collected throughout a term (classwork, homework, tests) that contribute a percentage weighting to a student's final subject grade, alongside the Examination score.
+**Admin Delegate** — A staff member given the same powers as a school administrator, for example while the administrator is away.
 
-**Conduct Centre** — The school's system for recording and managing student/staff behaviour and discipline cases.
+**Admissions** — Where a school adds students and staff, one at a time or by importing a CSV file, and manages activation codes.
 
-**Force Push** — An administrator/leadership action that publishes a class's report cards even while some subjects are still awaiting scores from their teachers — those subjects stay open for the remaining teachers.
+**CA (Continuous Assessment)** — Classwork, homework and tests through the term. Together with the examination it makes up a subject's final score, using the weighting in the assessment template.
 
-**Grading Scale** — The set of score ranges (bands) and corresponding letter/number grades your school uses. Versioned, so a report card always shows the grade it was actually calculated with, even if the scale is edited later.
+**Assessment template** — The school's rule for how CA and the examination are weighted for a class, subject and term. It must be published before scores can be entered.
 
-**House** — A student grouping used for inter-house competitions and pastoral care, each with a House Master, House Patron, and House Captain.
+**Confirmation code** — The code texted to your phone while you activate your account, valid for 10 minutes.
 
-**Learning Support Insight** — Automatically generated, supportive observations about a student's academic trend, based only on their own real recorded data.
+**Conduct Centre** — Where the school records and follows up conduct cases, concerns, complaints and commendations.
 
-**Promotion Rules** — The school-configured criteria (minimum average, subject pass marks, etc.) that decide whether a student is promoted at the end of the year.
+**Force Push** — Publishing all of a class's unpublished report cards for a term, even if some subjects are still missing. Those subjects can still be filled in later.
 
-**Publish** — Making a report card, assessment template, or grading scale visible/usable — nothing is visible to students, parents, or teachers until it's published.
+**Grading scale** — The score ranges and grades the school uses. Versioned, so a report card keeps the grade it was given.
 
-**Term** — An academic term/semester, defined in Academic Office with its own start/end dates and lock status.
+**House** — A group of students for inter-house competition and pastoral care.
 
-**Transit (Academic Year Transition)** — The formal, rule-based, audited process for promoting every student to their next class at the end of the academic year.
+**Intelligence Centre** — The school leaders' reports and analytics: academics, attendance, adoption, finance and operations.
+
+**Learning Support** — Supportive suggestions about a student's progress, based only on their own records.
+
+**Module** — One part of SMIK-Af, such as Finance, Library or Canteen. A school can switch modules on or off.
+
+**Offline workspace** — Work saved on your device while offline, waiting to be sent.
+
+**Pending register** — A class register that has not been submitted yet. It is not counted as absences.
+
+**Promotion Rules** — The school's criteria for promoting students at the end of the year.
+
+**Publish** — Making something visible or usable: a report card to the student and parent, or a template to teachers.
+
+**Scheme of Learning** — A teacher's plan for a subject and class across the academic year.
+
+**Term** — An academic term, with start and end dates, set in Academic Office.
+
+**Academic Year Transition** — The rule-based, recorded process that promotes every student at the end of the year.
